@@ -1,0 +1,14 @@
+node_modules
+dist
+coverage
+tests
+.git
+.gitignore
+.env
+.env.*
+*.log
+*.pem
+*.key
+*.crt
+README.md
+docker-compose.yml

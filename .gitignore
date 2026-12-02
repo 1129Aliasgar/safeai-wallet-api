@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+*.tsbuildinfo
+
+# Environment files: .env.example is the documented template and is committed
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Local database dumps and files
+*.dump
+*.sql.gz
+pgdata/
+postgres-data/
+
+# Private keys, certificates and secrets
+*.pem
+*.key
+*.crt
+*.p12
+secrets/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+*.tmp
